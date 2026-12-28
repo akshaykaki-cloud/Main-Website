@@ -123,7 +123,7 @@ footer .wrap{max-width:1100px;display:flex;justify-content:space-between;gap:12p
     <h1>What’s slowing your business <em>down?</em></h1>
     <p class="lede">Answer four quick questions. We’ll recommend the right fix for your business — with a price and a few things you can do this week, free.</p>
     <button class="btn" data-next>Let’s start <span aria-hidden="true">→</span></button>
-    <div class="meta"><span>About 1 minute</span><span>No obligation</span><span>Kingston-based team</span></div>
+    <div class="meta"><span>About 1 minute</span><span>No obligation</span><span>Based in Kingston</span></div>
   </section>
 
   <!-- 1 type -->
@@ -184,7 +184,7 @@ footer .wrap{max-width:1100px;display:flex;justify-content:space-between;gap:12p
   <section class="step" data-step="4">
     <div class="count"><b></b>4 of 4</div>
     <h2>Where should we send your plan?</h2>
-    <p class="help">You’ll see it right away. We’ll follow up once — no spam.</p>
+    <p class="help">You’ll see it right away. We’ll follow up once — no spam. <a href="privacy.html" style="text-decoration:underline">Privacy</a></p>
     <div class="two">
       <div class="fld"><input id="name" autocomplete="name" placeholder=" "><label for="name">Your name</label></div>
       <div class="fld"><input id="biz" autocomplete="organization" placeholder=" "><label for="biz">Business name</label></div>
@@ -221,15 +221,16 @@ else document.querySelectorAll('.logo, .hdr-link').forEach(function(a){ a.setAtt
 
 /* Catalog — keep in sync with api/route.js and the plan builder on index.html */
 var P = {
-  launch:{name:'Launch Site', one:'A professional 5-page site, built and launched on your domain.', setup:899, mo:0},
-  care:  {name:'Site + Care', one:'A new website, plus hosting, backups, security and monthly edits.', setup:899, mo:59},
-  deploy:{name:'Deploy & Host', one:'Your existing site put live with domain, SSL, email and analytics.', setup:199, mo:0},
-  chat:  {name:'AI Chatbot', one:'Answers customer questions on your website 24/7 and captures leads.', setup:499, mo:79},
-  call:  {name:'AI Call Assistant', one:'Answers your phone, books appointments and texts you a summary.', setup:799, mo:149},
-  cal:   {name:'Calendar Manager', one:'Online booking with reminders and self-serve rescheduling.', setup:299, mo:49},
-  mkt:   {name:'Marketing Starter', one:'12 posts a month, Google profile updates and a monthly promo.', setup:0, mo:499},
-  seo:   {name:'Local SEO', one:'Show up when locals search — profile, listings, reviews.', setup:0, mo:399},
-  auto:  {name:'Automation', one:'One repetitive task — follow-ups, invoices or data entry — handled automatically.', setup:349, mo:0},
+  one:   {name:'One-Page Site', one:'A single mobile-first page with your services and a contact form.', setup:299, mo:0},
+  launch:{name:'Launch Site', one:'A professional 5-page site, built and launched on your domain.', setup:499, mo:0},
+  care:  {name:'Site + Care', one:'A new website, plus hosting, backups, security and monthly edits.', setup:499, mo:45},
+  deploy:{name:'Deploy & Host', one:'Your existing site put live with domain, SSL, email and analytics.', setup:149, mo:0},
+  chat:  {name:'AI Chatbot', one:'Answers customer questions on your website 24/7 and captures leads.', setup:249, mo:49},
+  call:  {name:'AI Call Assistant', one:'Answers your phone, books appointments and texts you a summary.', setup:399, mo:99},
+  cal:   {name:'Calendar Manager', one:'Online booking with reminders and self-serve rescheduling.', setup:149, mo:25},
+  mkt:   {name:'Marketing Starter', one:'12 posts a month, Google profile updates and a monthly promo.', setup:0, mo:249},
+  seo:   {name:'Local SEO', one:'Show up when locals search — profile, listings, reviews.', setup:0, mo:199},
+  auto:  {name:'Automation', one:'One repetitive task — follow-ups, invoices or data entry — handled automatically.', setup:199, mo:0},
   ugc:   {name:'UGC content', one:'Four short videos for Reels, TikTok and Shorts.', setup:299, mo:0},
   onhand:{name:'OnHand inventory assistant', one:'An AI assistant grounded in your real stock — what’s in, what’s low, which aisle.', quote:true},
   signal:{name:'Business insights (Signal)', one:'Your sales numbers turned into a plain-English report on what to do next.', quote:true},
@@ -253,6 +254,7 @@ var WINS = {
   call:['Turn on voicemail-to-text so no message gets lost.','Add your hours and a booking link to your voicemail greeting.','Check last month’s missed-call log — that’s your number to beat.'],
   cal:['Send a reminder text the day before every appointment — it cuts no-shows.','Block your busiest hours so bookings stop landing on them.','Put a “Book now” link in your Google profile and Instagram bio.'],
   care:['Make sure your phone number is tappable on mobile.','Put your hours and location on the homepage, above the fold.','Add 3 recent photos of your work or space.'],
+  one:['Make sure your phone number is tappable on mobile.','Put your hours and location on the homepage, above the fold.','Add 3 recent photos of your work or space.'],
   launch:['Make sure your phone number is tappable on mobile.','Put your hours and location on the homepage, above the fold.','Add 3 recent photos of your work or space.'],
   deploy:['Check your site loads in under 3 seconds on a phone.','Make sure it uses https (the padlock).','Connect Google Search Console — it’s free.'],
   chat:['Write down the 10 questions you get most — that’s your FAQ.','Pin your hours and prices on your Google profile.','Reply to every Google question that’s been asked.'],
@@ -327,7 +329,7 @@ function fallback(){
   MAP.forEach(function(m){ if (A.pains.indexOf(m[0]) > -1 && keys.indexOf(m[1]) < 0) keys.push(m[1]); });
   if (!keys.length) keys = ['custom'];
   var first = MAP.filter(function(m){ return A.pains.indexOf(m[0]) > -1; })[0];
-  var reason = (first ? WHY[first[0]] + ' ' : '') + P[keys[0]].name + ' is the most direct fix for what you described' + (A.type ? ' — and it works well for a ' + A.type.toLowerCase().replace(/^something else$/,'business') + '.' : '.');
+  var reason = (first ? WHY[first[0]] + ' ' : '') + P[keys[0]].name + ' is the most direct fix for what you described' + '.';
   return {primary:keys[0], addons:keys.slice(1,3), reason:reason, quick_wins:WINS[keys[0]] || WINS.custom, summary:(A.type||'Business') + ', ' + (A.size||'size n/a') + ' — pains: ' + (A.pains.join(', ') || 'see details'), source:'rules'};
 }
 
@@ -359,7 +361,7 @@ function render(rec){
   var disc = priced >= 2 ? setup * .15 : 0;
   var wins = (rec.quick_wins && rec.quick_wins.length ? rec.quick_wins : WINS[rec.primary] || WINS.custom).slice(0, 3);
   var pm = P[rec.primary];
-  var planParam = all.filter(function(k){ return ['launch','care','deploy','chat','call','cal','mkt','seo','auto','ugc','custom'].indexOf(k) > -1; }).join(',');
+  var planParam = all.filter(function(k){ return ['one','launch','care','deploy','chat','call','cal','mkt','seo','auto','ugc','custom'].indexOf(k) > -1; }).join(',');
   var first = (A.name || '').split(' ')[0];
 
   var h = '';
@@ -371,7 +373,7 @@ function render(rec){
     h += '</div>';
   }
   h += '<p class="sub">Estimated price</p><div class="price"><div><small>One-time setup</small><strong>' + (setup ? money(setup - disc) : (quoted ? 'Quoted' : '$0')) + (setup && quoted ? '+' : '') + '</strong></div><div><small>Monthly</small><strong>' + money(mo) + '</strong></div></div>';
-  h += '<p class="price-note">' + (disc ? 'Includes 15% bundle savings (' + money(disc) + '). ' : '') + (quoted ? 'Custom work is quoted after a short call. ' : '') + 'CAD, plus HST. Month-to-month — cancel any time.</p>';
+  h += '<p class="price-note">' + (disc ? 'Includes 15% bundle savings (' + money(disc) + '). ' : '') + (quoted ? 'Custom work is quoted after a short call. ' : '') + 'CAD. Taxes extra where they apply. Monthly plans are month-to-month with 30 days’ notice.</p>';
   h += '<p class="sub">Three things you can do this week — free</p><ul class="wins">' + wins.map(function(w){ return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>';
   var mail = 'mailto:akshayk.inbox@gmail.com?subject=' + encodeURIComponent('Free call — ' + (A.business || A.name)) + '&body=' + encodeURIComponent('Hi Redstone,\n\nI’d like to book the free 20-minute call about my plan (' + all.map(function(k){ return P[k].name; }).join(', ') + ').\n\nBest times for me: \n\n' + A.name + (A.phone ? '\n' + A.phone : ''));
   h += '<div class="cta-row"><a class="btn" href="' + mail + '">Book a free 20-min call <span aria-hidden="true">→</span></a>' + (SITE ? '<a class="btn ghost" href="' + SITE + '?plan=' + encodeURIComponent(planParam) + '#plans">Adjust this plan</a>' : '') + '</div>';

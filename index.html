@@ -18,7 +18,7 @@
 </script>
 <style>
 :root{
-  --bg:#0a0a0b;--bg2:#111113;--ink:#ededee;--muted:#8b8b92;--dim:#5a5a61;--line:#ffffff14;--line2:#ffffff24;
+  --bg:#0a0a0b;--bg2:#111113;--ink:#ededee;--muted:#8b8b92;--dim:#85858d;--line:#ffffff14;--line2:#ffffff24;
   --red:#ff4433;--red2:#ff6a55;
   --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
   --display:'Inter Tight','Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
@@ -361,7 +361,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 30px;overflow:hidden}
     <div class="stats">
       <div class="stat rv"><b>24/7</b><span>Calls and questions answered, even after close</span></div>
       <div class="stat rv"><b>Days</b><span>Not months, to get an assistant live</span></div>
-      <div class="stat rv"><b>1</b><span>Team that builds it, hosts it and keeps it running</span></div>
+      <div class="stat rv"><b>1</b><span>Point of contact, from first call to launch and after</span></div>
     </div>
   </div>
 </section>
@@ -448,19 +448,20 @@ footer{border-top:1px solid var(--line);padding:40px 0 30px;overflow:hidden}
       <form id="planForm" onsubmit="return false">
         <div class="grp"><h3>Website</h3><p>Pick one, or skip.</p>
           <label class="opt"><input type="radio" name="web" value="" checked><span class="box"></span><span class="t"><b>No website for now</b></span><span class="pr"></span></label>
-          <label class="opt"><input type="radio" name="web" value="launch" data-name="Launch Site" data-setup="899" data-mo="0"><span class="box"></span><span class="t"><b>Launch Site</b><small>Up to 5 pages, mobile-first, forms, Google-ready, on your domain.</small></span><span class="pr">$899 once</span></label>
-          <label class="opt"><input type="radio" name="web" value="care" data-name="Site + Care" data-setup="899" data-mo="59"><span class="box"></span><span class="t"><b>Site + Care</b><small>Everything in Launch, plus hosting, backups, security and monthly edits.</small></span><span class="pr">$899 + $59/mo</span></label>
-          <label class="opt"><input type="radio" name="web" value="deploy" data-name="Deploy &amp; Host" data-setup="199" data-mo="0"><span class="box"></span><span class="t"><b>Deploy &amp; Host</b><small>Have a site already? We put it live with domain, SSL, email and analytics.</small></span><span class="pr">$199 once</span></label>
+          <label class="opt"><input type="radio" name="web" value="one" data-name="One-Page Site" data-setup="299" data-mo="0"><span class="box"></span><span class="t"><b>One-Page Site</b><small>A single mobile-first page with your services, contact form and map link.</small></span><span class="pr">$299 once</span></label>
+          <label class="opt"><input type="radio" name="web" value="launch" data-name="Launch Site" data-setup="499" data-mo="0"><span class="box"></span><span class="t"><b>Launch Site</b><small>Up to 5 pages, mobile-first, forms, Google-ready, on your domain.</small></span><span class="pr">$499 once</span></label>
+          <label class="opt"><input type="radio" name="web" value="care" data-name="Site + Care" data-setup="499" data-mo="45"><span class="box"></span><span class="t"><b>Site + Care</b><small>Everything in Launch, plus hosting, backups, security and monthly edits.</small></span><span class="pr">$499 + $45/mo</span></label>
+          <label class="opt"><input type="radio" name="web" value="deploy" data-name="Deploy &amp; Host" data-setup="149" data-mo="0"><span class="box"></span><span class="t"><b>Deploy &amp; Host</b><small>Have a site already? We put it live with domain, SSL, email and analytics.</small></span><span class="pr">$149 once</span></label>
         </div>
         <div class="grp"><h3>AI assistants</h3><p>Answer every customer, day or night.</p>
-          <label class="opt"><input type="checkbox" name="ai" value="chat" data-name="AI Chatbot" data-setup="499" data-mo="79"><span class="box"></span><span class="t"><b>AI Chatbot</b><small>Trained on your services, hours and FAQs. Captures leads for you.</small></span><span class="pr">$499 + $79/mo</span></label>
-          <label class="opt"><input type="checkbox" name="ai" value="call" data-name="AI Call Assistant" data-setup="799" data-mo="149"><span class="box"></span><span class="t"><b>AI Call Assistant</b><small>Answers your phone, books appointments, texts you a summary.</small></span><span class="pr">$799 + $149/mo</span></label>
-          <label class="opt"><input type="checkbox" name="ai" value="cal" data-name="Calendar Manager" data-setup="299" data-mo="49"><span class="box"></span><span class="t"><b>Calendar Manager</b><small>Online booking, reminders and rescheduling, synced to your calendar.</small></span><span class="pr">$299 + $49/mo</span></label>
+          <label class="opt"><input type="checkbox" name="ai" value="chat" data-name="AI Chatbot" data-setup="249" data-mo="49"><span class="box"></span><span class="t"><b>AI Chatbot</b><small>Trained on your services, hours and FAQs. Captures leads for you.</small></span><span class="pr">$249 + $49/mo</span></label>
+          <label class="opt"><input type="checkbox" name="ai" value="call" data-name="AI Call Assistant" data-setup="399" data-mo="99"><span class="box"></span><span class="t"><b>AI Call Assistant</b><small>Answers your phone, books appointments, texts you a summary.</small></span><span class="pr">$399 + $99/mo</span></label>
+          <label class="opt"><input type="checkbox" name="ai" value="cal" data-name="Calendar Manager" data-setup="149" data-mo="25"><span class="box"></span><span class="t"><b>Calendar Manager</b><small>Online booking, reminders and rescheduling, synced to your calendar.</small></span><span class="pr">$149 + $25/mo</span></label>
         </div>
         <div class="grp"><h3>Marketing</h3><p>Get found, stay visible, follow up automatically.</p>
-          <label class="opt"><input type="checkbox" name="mk" value="mkt" data-name="Marketing Starter" data-setup="0" data-mo="499"><span class="box"></span><span class="t"><b>Marketing Starter</b><small>12 posts a month, Google Business Profile updates, one promo campaign.</small></span><span class="pr">$499/mo</span></label>
-          <label class="opt"><input type="checkbox" name="mk" value="seo" data-name="Local SEO" data-setup="0" data-mo="399"><span class="box"></span><span class="t"><b>Local SEO</b><small>Profile optimization, local listings, review requests, monthly report.</small></span><span class="pr">$399/mo</span></label>
-          <label class="opt"><input type="checkbox" name="mk" value="auto" data-name="Automation workflow" data-setup="349" data-mo="0"><span class="box"></span><span class="t"><b>Automation</b><small>One workflow — follow-ups, review requests, invoices or data entry.</small></span><span class="pr">$349 each</span></label>
+          <label class="opt"><input type="checkbox" name="mk" value="mkt" data-name="Marketing Starter" data-setup="0" data-mo="249"><span class="box"></span><span class="t"><b>Marketing Starter</b><small>12 posts a month, Google Business Profile updates, one promo campaign.</small></span><span class="pr">$249/mo</span></label>
+          <label class="opt"><input type="checkbox" name="mk" value="seo" data-name="Local SEO" data-setup="0" data-mo="199"><span class="box"></span><span class="t"><b>Local SEO</b><small>Profile optimization, local listings, review requests, monthly report.</small></span><span class="pr">$199/mo</span></label>
+          <label class="opt"><input type="checkbox" name="mk" value="auto" data-name="Automation workflow" data-setup="199" data-mo="0"><span class="box"></span><span class="t"><b>Automation</b><small>One workflow — follow-ups, review requests, invoices or data entry.</small></span><span class="pr">$199 each</span></label>
           <label class="opt"><input type="checkbox" name="mk" value="ugc" data-name="UGC video pack" data-setup="299" data-mo="0"><span class="box"></span><span class="t"><b>UGC content</b><small>Four short videos for Reels, TikTok and Shorts.</small></span><span class="pr">$299 / pack</span></label>
         </div>
         <div class="grp"><h3>Custom</h3><p>Something bigger, built around your data.</p>
@@ -473,7 +474,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 30px;overflow:hidden}
         <div class="totals"><div><small>One-time setup</small><b id="tSetup">$0</b></div><div><small>Monthly</small><b id="tMo">$0</b></div></div>
         <p class="save" id="save"></p>
         <button class="btn" type="button" id="sendPlan">Send me this plan <span aria-hidden="true">→</span></button>
-        <p class="fine">CAD, plus HST. Choose two or more and save 15% on setup. Monthly plans are month-to-month. Heavy call volume billed at cost.</p>
+        <p class="fine">CAD. Taxes extra where they apply. Choose two or more and save 15% on setup. Monthly plans are month-to-month. The call assistant includes 200 minutes a month; extra minutes are billed at cost. Domain registration is separate and stays in your name.</p>
       </aside>
     </div>
   </div>
@@ -501,12 +502,12 @@ footer{border-top:1px solid var(--line);padding:40px 0 30px;overflow:hidden}
   <div class="wrap faq-grid">
     <div><span class="label"><i></i>Questions</span><h2 style="margin-top:28px;font-size:clamp(34px,4vw,60px)">Straight answers.</h2></div>
     <div>
-      <details><summary>Am I locked into a contract?</summary><p>No. Monthly plans are month-to-month with 30 days’ notice. One-time setups are paid when we start, and you approve the work before it goes live.</p></details>
+      <details><summary>Am I locked into a contract?</summary><p>No. Monthly plans are month-to-month with 30 days’ notice. One-time setups are half to start and half when it goes live, and you approve the work first.</p></details>
       <details><summary>How does the AI call assistant work?</summary><p>Calls forward to the assistant when you’re busy or closed — or always, if you prefer. It answers naturally, handles common questions, books into your calendar and texts you a summary. Anything unusual comes straight to you.</p></details>
-      <details><summary>Can I start small?</summary><p>That’s how most clients start — a website or chatbot first, then booking or marketing when it makes sense. Add a second service and setup is 15% off.</p></details>
+      <details><summary>Can I start small?</summary><p>Yes. Start with a one-page site or a chatbot, then add booking or marketing when it makes sense. Add a second service and setup is 15% off.</p></details>
       <details><summary>Do I need to be technical?</summary><p>Not at all. Tell us how your business works in plain language. We set it up and show you how to use it.</p></details>
       <details><summary>How long does it take?</summary><p>Assistants and booking: usually a few days. Websites: one to two weeks. Custom builds get a timeline with their quote.</p></details>
-      <details><summary>Is my data safe?</summary><p>Your information is only used to run your tools, and stays private to your business.</p></details>
+      <details><summary>Is my data safe?</summary><p>We only use your information to reply to you and run your tools, and we don’t sell it. <a href="privacy.html" style="text-decoration:underline">Read the privacy page</a>.</p></details>
     </div>
   </div>
 </section>
@@ -547,7 +548,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 30px;overflow:hidden}
 <footer>
   <div class="wrap">
     <p class="big-word" aria-hidden="true">redstone</p>
-    <div class="foot"><span>© <span id="yr">2026</span> Redstone AI Solutions · Kingston, ON</span><span>The automation behind your business.</span><a href="#top">Back to top ↑</a></div>
+    <div class="foot"><span>© <span id="yr">2026</span> Redstone AI Solutions · Kingston, ON</span><span>The automation behind your business.</span><a href="privacy.html">Privacy</a><a href="#top">Back to top ↑</a></div>
   </div>
 </footer>
 
@@ -655,7 +656,7 @@ function calc(){
   save.textContent = disc ? 'Bundle applied — you save ' + money(disc) + ' on setup.' : (sel.length === 1 ? 'Add one more service to save 15% on setup.' : '');
   currentPlan = sel.length ? sel.map(function(i){ return i.dataset.name; }).join(', ') + ' — setup ' + money(setup - disc) + (quote ? ' + custom quote' : '') + ', ' + money(mo) + '/mo' : '';
 }
-try { var pre = new URLSearchParams(location.search).get('plan'); if (pre) { pre.split(',').forEach(function(k){ var map = {launch:'launch',care:'care',deploy:'deploy',chat:'chat',call:'call',cal:'cal',mkt:'mkt',seo:'seo',auto:'auto',ugc:'ugc',custom:'custom'}; var el = map[k] && pf.querySelector('input[value="' + map[k] + '"]'); if (el) el.checked = true; }); } } catch (e) {}
+try { var pre = new URLSearchParams(location.search).get('plan'); if (pre) { pre.split(',').forEach(function(k){ var map = {one:'one',launch:'launch',care:'care',deploy:'deploy',chat:'chat',call:'call',cal:'cal',mkt:'mkt',seo:'seo',auto:'auto',ugc:'ugc',custom:'custom'}; var el = map[k] && pf.querySelector('input[value="' + map[k] + '"]'); if (el) el.checked = true; }); } } catch (e) {}
 pf.addEventListener('change', calc); calc();
 document.getElementById('sendPlan').addEventListener('click', function(){
   var chip = document.getElementById('planChip');

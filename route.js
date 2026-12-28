@@ -5,15 +5,16 @@
 // If this function fails, start.html falls back to built-in rules, so the page always works.
 
 const PACKAGES = {
-  launch: "Launch Site — $899 one-time. 5-page mobile site launched on their domain. For businesses with no site that just need one.",
-  care: "Site + Care — $899 + $59/mo. New website plus hosting, backups, security and monthly edits. Default website pick for owners with no site or an outdated one.",
-  deploy: "Deploy & Host — $199. They already have a site or design; we put it live with domain, SSL, email, analytics.",
-  chat: "AI Chatbot — $499 + $79/mo. Answers customer questions on their website 24/7 (hours, prices, services) and captures leads.",
-  call: "AI Call Assistant — $799 + $149/mo. Answers the phone when they're busy or closed, answers questions, books appointments, texts the owner a summary.",
-  cal: "Calendar Manager — $299 + $49/mo. Online booking page, reminders that cut no-shows, self-serve rescheduling.",
-  mkt: "Marketing Starter — $499/mo. 12 social posts a month, Google Business Profile updates, one promo campaign.",
-  seo: "Local SEO — $399/mo. Google Business Profile optimization, listings, review requests, monthly report.",
-  auto: "Automation — $349 per workflow. Automates one repetitive task: follow-ups, review requests, invoices, data entry.",
+  one: "One-Page Site — $299 one-time. A single mobile page with services and a contact form. For solo owners on a tight budget.",
+  launch: "Launch Site — $499 one-time. 5-page mobile site launched on their domain. For businesses with no site that just need one.",
+  care: "Site + Care — $499 + $45/mo. New website plus hosting, backups, security and monthly edits. Default website pick for owners with no site or an outdated one.",
+  deploy: "Deploy & Host — $149. They already have a site or design; we put it live with domain, SSL, email, analytics.",
+  chat: "AI Chatbot — $249 + $49/mo. Answers customer questions on their website 24/7 (hours, prices, services) and captures leads.",
+  call: "AI Call Assistant — $399 + $99/mo. Answers the phone when they're busy or closed, answers questions, books appointments, texts the owner a summary.",
+  cal: "Calendar Manager — $149 + $25/mo. Online booking page, reminders that cut no-shows, self-serve rescheduling.",
+  mkt: "Marketing Starter — $249/mo. 12 social posts a month, Google Business Profile updates, one promo campaign.",
+  seo: "Local SEO — $199/mo. Google Business Profile optimization, listings, review requests, monthly report.",
+  auto: "Automation — $199 per workflow. Automates one repetitive task: follow-ups, review requests, invoices, data entry.",
   ugc: "UGC content — $299 per pack. Four short customer-style videos for Reels/TikTok/Shorts.",
   onhand: "OnHand — custom quote. AI floor assistant grounded in a store's real inventory: stock counts, locations, the right product. For retail with stock-tracking pain.",
   signal: "Signal — custom quote. Turns sales data into a plain-English report on what's moving and what to do. For owners who don't understand their numbers.",
@@ -109,7 +110,7 @@ ${list}
 How to decide:
 - Pick ONE primary package: the single most direct fix for their biggest problem. Start small — a package, not a custom build, whenever a package genuinely solves it.
 - Add up to TWO add-ons only if they clearly address other problems they mentioned. Fewer is better than padding. Never repeat the primary.
-- Missed calls → call. Booking back-and-forth / no-shows → cal (or call if they also miss calls). Repeated customer questions → chat. No or outdated website → care (launch if budget-sensitive solo owner; deploy if they already have a site/design). Not found on Google → seo. No time for social → mkt (ugc if they want video). Repetitive admin → auto. Stock tracking (retail) → onhand. Don't understand their numbers → signal. Anything that doesn't fit → custom.
+- Missed calls → call. Booking back-and-forth / no-shows → cal (or call if they also miss calls). Repeated customer questions → chat. No or outdated website → care (one or launch if budget-sensitive solo owner; deploy if they already have a site/design). Not found on Google → seo. No time for social → mkt (ugc if they want video). Repetitive admin → auto. Stock tracking (retail) → onhand. Don't understand their numbers → signal. Anything that doesn't fit → custom.
 - Use their business type: a salon or clinic lives on bookings and calls; a trades business lives on calls and Google; retail on stock, Google and social.
 
 Writing:
