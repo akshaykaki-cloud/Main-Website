@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ron's Auto Body | Rust and collision repair in Kingston (concept preview)</title>
+<meta name="description" content="Rust repair, collision repair and paint matching in Portsmouth village, Kingston. Concept homepage by Redstone AI Solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoBodyShop","name":"Ron's Auto Body","telephone":"+1-613-544-5350","email":"rob@ronsautobody.ca","address":{"@type":"PostalAddress","streetAddress":"169 Yonge Street","addressLocality":"Kingston","addressRegion":"ON","postalCode":"K7M 1G2","addressCountry":"CA"},"openingHours":"Mo-Fr 08:00-16:00"}
+</script>
+<style>
+:root{--paint:#a3152a;--ink:#17191c;--soft:#50565d;--floor:#e9ebec;--card:#fff;--line:#cfd3d6;--night:#17191c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--floor);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+.concept{background:#fff;font-size:13px;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:var(--night);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.logo{font-weight:800;font-stretch:118%;font-size:21px;text-decoration:none;letter-spacing:-.01em}
+.links{display:flex;gap:28px;font-size:15px}
+.links a{text-decoration:none;color:#d3d7da}.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:700 16px Archivo,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.solid{background:var(--paint);color:#fff;transition:background .35s}
+.white{background:#fff;color:var(--ink)}
+.line{border-color:var(--ink)}
+:focus-visible{outline:3px solid #1b6fd8;outline-offset:3px}
+h1,h2{font-weight:800;font-stretch:115%;line-height:1.05;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,66px)}
+h2{font-size:clamp(29px,3.6vw,42px)}
+h3{font-size:20px;margin:0 0 6px;line-height:1.25}
+p{margin:0}
+.hero{padding:64px 0 0;overflow:hidden}
+.top{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:end}
+.top p{font-size:19px;color:var(--soft);margin-bottom:24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.car{display:block;width:min(900px,100%);margin:30px auto 0}
+.body{fill:var(--paint);transition:fill .35s}
+.booth{background:linear-gradient(#e9ebec 0 70%,#c9cdd0 70%)}
+.swatches{background:var(--night);color:#fff;padding:18px 0}
+.swatches .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.row{display:flex;gap:10px}
+.row button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;background:var(--c);cursor:pointer;padding:0}
+.row button[aria-pressed=true]{box-shadow:0 0 0 3px var(--night),0 0 0 6px #fff}
+section.s{padding:84px 0}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:34px}
+.jobs div{border-top:2px solid var(--ink);padding:20px 0 30px}
+.jobs p,.muted{color:var(--soft)}
+.promise{background:var(--paint);color:#fff;transition:background .35s}
+.promise .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.promise p{font-size:18px}
+.quote{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+dl{margin:28px 0 0;display:grid;gap:18px}dt{font-weight:700}dd{margin:0;color:var(--soft)}
+form{background:var(--card);border-radius:10px;padding:28px;display:grid;gap:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:inherit;font-weight:400;min-height:48px;padding:10px 12px;border:1.5px solid #878e95;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+.reviews{border:2px dashed #9aa1a7;border-radius:10px;padding:30px;text-align:center;color:var(--soft)}
+footer{background:var(--night);color:#d3d7da;padding:32px 0;font-size:15px}
+.callbar{display:none}
+@media(max-width:860px){.top,.promise .wrap,.quote,.jobs{grid-template-columns:1fr}.links{display:none}.hero{padding-top:40px}.top{gap:22px}section.s{padding:60px 0}}
+@media(max-width:560px){.two{grid-template-columns:1fr}nav .btn,.top .solid{display:none}body{padding-bottom:72px}.callbar{display:flex;position:fixed;inset:auto 0 0;z-index:30;min-height:62px;border-radius:0}form{padding:20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="concept">Concept preview by <a href="https://www.redstoneai.io">Redstone AI Solutions</a>. Not the official website of Ron's Auto Body.</div>
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#top">Ron's Auto Body</a>
+<div class="links"><a href="#work">What we fix</a><a href="#warranty">Warranty</a><a href="#estimate">Hours and location</a></div>
+<a class="btn white" href="tel:+16135445350">613-544-5350</a>
+</nav></header>
+<main id="top">
+<div class="hero">
+<div class="wrap top">
+<h1>Rust and collision repair, matched to your paint.</h1>
+<div><p>In Portsmouth village, repairing Kingston's cars for over 35 years.</p>
+<div class="cta"><a class="btn solid" href="tel:+16135445350">Call 613-544-5350</a><a class="btn line" href="#estimate">Ask for an estimate</a></div></div>
+</div>
+<div class="booth"><svg class="car" viewBox="0 0 900 300" role="img" aria-label="Side view of a car in the chosen paint colour">
+<ellipse cx="450" cy="263" rx="400" ry="13" fill="#000" opacity=".22"/>
+<path class="body" d="M62 218c-10-34-4-66 20-78 40-18 96-26 158-32 50-40 104-68 190-70 98-2 150 24 212 72 82 6 150 20 178 46 18 18 22 44 14 66-4 12-14 18-28 18H92c-16 0-26-8-30-22z"/>
+<path d="M82 140c40-18 96-26 158-32h402c82 6 150 20 178 46-120-20-230-26-370-26s-260 0-368 12z" fill="#fff" opacity=".2"/>
+<path d="M276 108c40-30 84-48 146-50v50zM440 57c70 0 118 14 166 51H440z" fill="#20262b"/>
+<path d="M300 106l46-38 18-6-40 44zM470 106l34-46 22 4-32 42z" fill="#fff" opacity=".14"/>
+<path d="M430 112c-4 40-2 82 4 124M268 116c-10 30-10 70 6 104M622 112c10 34 6 76-14 112" fill="none" stroke="#000" stroke-opacity=".32" stroke-width="2.5"/>
+<path d="M368 142h36M556 142h36" stroke="#000" stroke-opacity=".4" stroke-width="6" stroke-linecap="round"/>
+<path d="M76 152c16-8 34-10 46-8-6 16-26 24-48 24z" fill="#ffd9c9"/><path d="M828 162c-18-6-38-8-52-6 6 14 30 22 58 22z" fill="#fff6d6"/>
+<path d="M70 222h764" stroke="#000" stroke-opacity=".3" stroke-width="8"/>
+<g><circle cx="206" cy="222" r="50" fill="#15181a"/><circle cx="206" cy="222" r="31" fill="#c4c9cd"/><circle cx="206" cy="222" r="9" fill="#50565d"/><path d="M206 193v58M177 222h58M186 202l40 40M226 202l-40 40" stroke="#7b838a" stroke-width="5"/></g>
+<g><circle cx="690" cy="222" r="50" fill="#15181a"/><circle cx="690" cy="222" r="31" fill="#c4c9cd"/><circle cx="690" cy="222" r="9" fill="#50565d"/><path d="M690 193v58M661 222h58M670 202l40 40M710 202l-40 40" stroke="#7b838a" stroke-width="5"/></g>
+</svg></div>
+<div class="swatches"><div class="wrap"><p><strong>What colour is yours?</strong> We match dealer paint, including custom finishes.</p>
+<div class="row" role="group" aria-label="Choose a paint colour">
+<button style="--c:#a3152a" aria-label="Red" aria-pressed="true"></button><button style="--c:#1d4f91" aria-label="Blue" aria-pressed="false"></button><button style="--c:#1f5c45" aria-label="Green" aria-pressed="false"></button><button style="--c:#5b6269" aria-label="Grey" aria-pressed="false"></button><button style="--c:#8a4312" aria-label="Copper" aria-pressed="false"></button>
+</div></div></div>
+</div>
+
+<section class="s" id="work"><div class="wrap"><h2>What we fix</h2>
+<div class="jobs">
+<div><h3>Collision repair</h3><p>Dents, damaged panels and crash repair, finished to match the rest of the car.</p></div>
+<div><h3>Rust repair</h3><p>Rust is one of our two specialties, along with collision work, at competitive prices.</p></div>
+<div><h3>Paint and custom finishes</h3><p>Colour matching to your dealer paint, or a custom finish if you want something different.</p></div>
+<div><h3>Fleet work</h3><p>Several vehicles to repair, or a new one that needs company colours and graphics.</p></div>
+<div><h3>Mobile estimates</h3><p>Too busy to drop by? Set up a time and we'll look at the car at your home or work.</p></div>
+<div><h3>Pick-up and drop-off</h3><p>We can collect your vehicle and bring it back if needed. Conditions apply.</p></div>
+</div></div></section>
+
+<section class="s promise" id="warranty"><div class="wrap"><h2>Our workmanship is covered for as long as you own the car.</h2><p>It's a written warranty. If there's a defect in the repair work on your invoice, we fix it free. Parts, materials and paint may carry their own supplier warranties, and some exclusions apply.</p></div></section>
+
+<section class="s" id="estimate"><div class="wrap quote">
+<div><h2>Ask for an estimate</h2>
+<dl><div><dt>Phone</dt><dd><a href="tel:+16135445350">613-544-5350</a></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:rob@ronsautobody.ca">rob@ronsautobody.ca</a></dd></div>
+<div><dt>Shop</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=169+Yonge+Street+Kingston+ON+K7M+1G2">169 Yonge Street, Kingston, ON K7M 1G2</a></dd></div>
+<div><dt>Hours</dt><dd>Monday to Friday, 8:00 am to 4:00 pm</dd></div></dl></div>
+<form action="#" onsubmit="return false">
+<div class="two"><label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label></div>
+<div class="two"><label>Year, make and model<input name="car"></label><label>What needs fixing?<select name="job"><option>Collision damage</option><option>Rust</option><option>Paint</option><option>Fleet vehicle</option><option>Something else</option></select></label></div>
+<label>Where should we look at it?<select name="where"><option>I'll bring it to the shop</option><option>At my home or work</option></select></label>
+<label>What happened?<textarea name="msg" rows="4"></textarea></label>
+<button class="btn solid" type="submit">Request my estimate</button>
+<p class="muted">Preview only. This form goes live on launch.</p>
+</form></div></section>
+
+<section class="s" style="padding-top:0"><div class="wrap"><div class="reviews">Your Google reviews appear here</div></div></section>
+</main>
+<footer><div class="wrap">Ron's Auto Body, 169 Yonge Street, Kingston. Concept design by Redstone AI Solutions.</div></footer>
+<a class="btn solid callbar" href="tel:+16135445350">Call 613-544-5350</a>
+<script>
+document.querySelectorAll('.row button').forEach((b,i,all)=>b.onclick=()=>{all.forEach(x=>x.setAttribute('aria-pressed',x===b));document.documentElement.style.setProperty('--paint',b.style.getPropertyValue('--c'))})
+</script>
+</body>
+</html>
